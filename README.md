@@ -4,10 +4,9 @@
 Desarrollar una aplicación en Python para supervisar el robot móvil PUDU T300 mediante VDA5050 y MQTT, y disponer de controles autorizados para elevar y descender su plataforma.
 
 ## Contenido
-- `SpecDriven.pdf`: especificación inicial del proyecto (añadir aquí el PDF que ya tienes).
-- `interfaz.png`: imagen de la propuesta de interfaz (añadir aquí tu imagen).
-- `Manual_VDA5050.pdf`: manual facilitado para consultar el protocolo (añadir aquí el manual).
-- `docs/`: planificación, checklist y bitácora.
+- `SpecDriven_PUDU_T300.pdf`: especificación inicial del proyecto y maqueta conceptual de la interfaz (Figura 1).
+- `VDA5050 Instruction Manual.pdf`: manual oficial para consultar el protocolo VDA5050 en el PUDU T300.
+- `docs/`: [plan_desarrollo.md](docs/plan_desarrollo.md), [checklist.md](docs/checklist.md) y [bitacora.md](docs/bitacora.md).
 - `src/`: código fuente de la aplicación (se completará durante el desarrollo).
 - `tests/`: pruebas del proyecto.
 
