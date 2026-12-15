@@ -1,0 +1,2 @@
+# Dependencias previstas. Se instalarán/ajustarán al comenzar la implementación.
+paho-mqtt

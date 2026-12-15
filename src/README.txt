@@ -1,0 +1,1 @@
+Carpeta reservada para el código Python. Los archivos main.py, interfaz.py, mqtt_client.py, vda5050.py y robot_controller.py se crearán durante la fase de programación, después de confirmar la configuración real del robot.
